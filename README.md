@@ -22,6 +22,10 @@ Ask Claude: "Which of my /compare/ pages should I keep?" and give it the Screami
 
 Measures wording overlap, not meaning. Thresholds are judgement calls.
 
+## Who made this
+
+Built by [Umer Daraz Khan](https://umerdarazkha-debug.github.io/), an SEO and AI search consultant. If you'd like me to check how ChatGPT, Gemini, Perplexity and Google AI Overviews describe your business, see the [AI Search Visibility Audit](https://umerdarazkha-debug.github.io/#audit).
+
 ## License
 
 MIT
